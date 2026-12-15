@@ -1,4 +1,4 @@
-import { ArrowRight, Bell, Gamepad2, Headphones, Search, Users, Video, Zap } from "lucide-react";
+import { ArrowRight, Bell, Gamepad2, Search, Users } from "lucide-react";
 
 const streams = [
   { game: "VALORANT", title: "Ranked grind — road to Radiant 🔥", creator: "NovaPlays", viewers: "2.4K", emoji: "🎯", style: "valorant", tags: ["FPS", "Competitive"] },
@@ -42,7 +42,7 @@ export default function Home() {
         </section>
 
         <section className="community-strip" id="community">
-          <div><div className="eyebrow">ONE COMMUNITY. EVERY PLATFORM.</div><h3>Find your next gaming crew.</h3><p>From mobile legends to PC esports, there's a place for every player.</p></div>
+          <div><div className="eyebrow">ONE COMMUNITY. EVERY PLATFORM.</div><h3>Find your next gaming crew.</h3><p>From mobile legends to PC esports, there&apos;s a place for every player.</p></div>
           <a className="primary" href="#join">Find your squad <Users size={15} style={{display:"inline",verticalAlign:"middle",marginLeft:5}}/></a>
         </section>
 
